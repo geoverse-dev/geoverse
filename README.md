@@ -20,8 +20,9 @@ geoverse.dev hosts projects across different areas of geospatial technology.
 
 Tools and libraries for working with open geospatial data formats, catalogs, and standards.
 
-- **Portolan SDKs** — Java and Python libraries for working with directory-based geospatial catalogs.
-- **Portolan Conformance** — Shared behavioral contracts and tests to support consistent implementations.
+- **Portolan SDKs** — Python, Java, TypeScript, Rust, and C libraries for reading, navigating, authoring, and writing directory-based geospatial catalogs.
+- **Portolan Conformance** — Deterministic behavioral contracts, fixtures, and adapter profiles shared by all five SDKs.
+- **Portolan SDK Acceptance** — Non-normative cross-language and external-catalog observations across released SDKs.
 
 ### 🗺️ Applications & integrations
 

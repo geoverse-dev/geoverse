@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Explore the Portolan SDK ecosystem: catalog reading, writing and materialization workflows, language implementations, and shared conformance tests.">
+<meta name="description" content="Explore Portolan SDKs for Python, Java, TypeScript, Rust, and C, plus their shared conformance and acceptance testing ecosystem.">
 <title>Portolan SDKs | geoverse.dev</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
@@ -12,7 +12,7 @@
 <body>
 <header class="site-header"><div class="wrap header-inner">
 <a class="brand" href="index.html" aria-label="geoverse.dev home"><img src="assets/logo.webp" alt="geoverse.dev"></a>
-<nav class="main-nav" aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="#implementations">SDKs</a><a href="#conformance">Conformance</a></nav>
+<nav class="main-nav" aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="#implementations">SDKs</a><a href="#validation">Validation</a></nav>
 <a class="header-cta" href="https://github.com/geoverse-dev" target="_blank" rel="noopener noreferrer">◉ &nbsp; Explore GitHub ↗</a>
 </div></header>
 <main>
@@ -20,8 +20,8 @@
 <div><a class="breadcrumb" href="index.html#projects">← Back to projects</a>
 <div class="eyebrow">PORTOLAN ECOSYSTEM</div>
 <h1>One catalog model.<br><span>Multiple languages.</span></h1>
-<p class="lead">Portolan SDKs explore a consistent way to read, construct, and evolve directory-based geospatial catalogs — with shared conformance tests across implementations.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="#implementations">Explore SDKs →</a><a class="btn btn-outline" href="#conformance">How conformance works ↗</a></div>
+<p class="lead">Portolan provides a consistent model for reading, navigating, authoring, and writing directory-based geospatial catalogs across Python, Java, TypeScript, Rust, and C.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#implementations">Explore five SDKs →</a><a class="btn btn-outline" href="#validation">How validation works ↗</a></div>
 </div>
 <div class="sdk-hero-image"><img src="assets/portolan.webp" alt="Illustration of layered catalogs and geospatial datasets"></div>
 </div></section>
@@ -39,21 +39,28 @@
 <div><h3>Portable by design</h3><p>Work with catalog structures without coupling the core API to a particular filesystem or cloud provider.</p></div>
 <div><h3>Testable behavior</h3><p>Use shared fixtures and expectations to catch differences between implementations.</p></div>
 </div></div></section>
-<section class="wrap sdk-section" id="implementations"><div class="section-kicker">IMPLEMENTATIONS</div><h2>Choose your language.</h2><p class="section-intro">Each repository owns its implementation and documentation. Availability and feature coverage may vary.</p>
+<section class="wrap sdk-section" id="implementations"><div class="section-kicker">FIVE IMPLEMENTATIONS</div><h2>Choose the SDK that fits your stack.</h2><p class="section-intro">The native SDKs share behavioral contracts while retaining language-appropriate APIs. C exposes the Rust implementation through a stable C11 ABI. Release status and platform coverage remain documented by each repository.</p>
 <div class="implementation-grid">
 <a class="impl-card" href="https://github.com/geoverse-dev/portolan-python" target="_blank" rel="noopener noreferrer"><div class="impl-icon">Py</div><div><h3>Python SDK <span>↗</span></h3><p>Python implementation of the Portolan catalog model and workflows.</p><div class="impl-meta">Python · Source &amp; docs</div></div></a>
 <a class="impl-card" href="https://github.com/geoverse-dev/portolan-java" target="_blank" rel="noopener noreferrer"><div class="impl-icon">J</div><div><h3>Java SDK <span>↗</span></h3><p>Java implementation for integrating Portolan catalogs into JVM-based applications.</p><div class="impl-meta">Java · Source &amp; docs</div></div></a>
+<a class="impl-card" href="https://github.com/geoverse-dev/portolan-typescript" target="_blank" rel="noopener noreferrer"><div class="impl-icon">TS</div><div><h3>TypeScript SDK <span>↗</span></h3><p>Native, browser-safe TypeScript for catalog graphs, editing, and storage-independent write plans.</p><div class="impl-meta">TypeScript · Node.js &amp; browser</div></div></a>
+<a class="impl-card" href="https://github.com/geoverse-dev/portolan-rust" target="_blank" rel="noopener noreferrer"><div class="impl-icon">Rs</div><div><h3>Rust SDK <span>↗</span></h3><p>Native Rust implementation focused on performance, memory safety, and cross-language interoperability.</p><div class="impl-meta">Rust · Native SDK</div></div></a>
+<a class="impl-card" href="https://github.com/geoverse-dev/portolan-c" target="_blank" rel="noopener noreferrer"><div class="impl-icon">C</div><div><h3>C SDK <span>↗</span></h3><p>A C11-compatible ABI backed by Portolan Rust for native C and C++ consumers.</p><div class="impl-meta">C11 ABI · Linux release candidate</div></div></a>
 </div>
-<p class="sdk-footnote">Other language experiments may be added as their repositories become public and ready to share.</p>
+<p class="sdk-footnote">Current release and compatibility details live in each SDK repository.</p>
 </section>
-<section class="wrap sdk-section conformance-section" id="conformance"><div class="section-kicker">SHARED VALIDATION</div><h2>How Portolan Conformance fits in.</h2><p class="section-intro">A common specification is most useful when independent SDKs can demonstrate that they interpret it consistently. The <a href="https://github.com/geoverse-dev/portolan-conformance" target="_blank" rel="noopener noreferrer">portolan-conformance</a> project provides a shared validation layer.</p>
-<div class="conformance-diagram" aria-label="Conformance fixtures and expected behavior are used to validate the Python and Java SDK implementations">
+<section class="wrap sdk-section conformance-section" id="validation"><div class="section-kicker">SHARED VALIDATION</div><h2>Contracts first, ecosystem evidence second.</h2><p class="section-intro">Portolan separates deterministic SDK behavior from observations of released implementations against external catalogs. Neither layer replaces the Portolan specification or the normative Rashid catalog validator.</p>
+<div class="validation-grid">
+<article class="validation-card"><div class="validation-label">DETERMINISTIC CONTRACTS</div><h3>Portolan Conformance</h3><p>Defines shared, metadata-focused behavior profiles, fixtures, and adapter protocols. Every SDK runs the same cases to expose cross-language differences without claiming full specification compliance.</p><a href="https://github.com/geoverse-dev/portolan-conformance" target="_blank" rel="noopener noreferrer">Explore conformance ↗</a></article>
+<article class="validation-card"><div class="validation-label">ECOSYSTEM OBSERVATIONS</div><h3>SDK Acceptance</h3><p>Runs released SDK adapters over the same captured catalogs and compares normalized responses without choosing an oracle. Reports are explicitly non-normative and keep remote failures separate from SDK failures.</p><a href="https://github.com/geoverse-dev/portolan-sdk-acceptance" target="_blank" rel="noopener noreferrer">Open acceptance repository ↗</a><small>Repository access is currently restricted.</small></article>
+</div>
+<div class="conformance-diagram" aria-label="Shared conformance contracts validate five Portolan SDK implementations">
 <div class="diagram-top"><strong>Portolan specifications &amp; expected behavior</strong><small>Common contracts · Fixtures · Validation scenarios</small></div>
 <div class="diagram-arrow">↓</div><div class="diagram-center"><strong>portolan-conformance</strong><small>Reusable tests and reference cases</small></div>
-<div class="diagram-split"><span>↙</span><span>↘</span></div><div class="diagram-bottom"><div><strong>Python SDK</strong><small>Implementation checks</small></div><div><strong>Java SDK</strong><small>Implementation checks</small></div></div>
+<div class="diagram-arrow">↓</div><div class="diagram-sdks"><span>Python</span><span>Java</span><span>TypeScript</span><span>Rust</span><span>C</span></div>
 </div>
 <div class="conformance-copy"><h3>What this helps verify</h3><ul><li>Catalog interpretation and structural consistency.</li><li>Expected behavior against shared fixtures.</li><li>Cross-language alignment as APIs evolve.</li><li>Read/write round trips as writing support is developed.</li></ul><p>Conformance tests validate implementations against the shared contracts; they do not replace the specifications themselves or imply that every SDK has completed every test.</p>
-<a class="btn btn-primary" href="https://github.com/geoverse-dev/portolan-conformance" target="_blank" rel="noopener noreferrer">Explore conformance on GitHub ↗</a></div>
+<p>Acceptance testing adds release-level and external-catalog evidence, while preserving the deterministic conformance suite as the source of SDK behavior expectations.</p></div>
 </section>
 <section class="sdk-bottom"><div class="wrap"><h2>Explore the broader ecosystem.</h2><p>Discover integrations, tools, benchmarks and experiments across geoverse.dev.</p><a class="btn btn-primary" href="index.html#projects">All projects →</a></div></section>
 </main>
