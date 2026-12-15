@@ -29,15 +29,15 @@ Tools and libraries for working with open geospatial data formats, catalogs, and
 Connecting open geospatial technologies and making spatial data more accessible.
 
 - **GeoServer + Portolan** — Integration of Portolan catalogs with GeoServer.
-- **GeoServer GitConfig** — Versioning, review, and restoration of GeoServer catalog configuration for vanilla and Cloud deployments.
+- **[GeoServer GitConfig](https://geoverse.dev/geoserver-gitconfig.html)** — Versioning, review, and restoration of GeoServer catalog configuration for vanilla and Cloud deployments, with a complete usage demonstration.
 - **JOSM GeoParquet** — Bringing GeoParquet datasets into JOSM for exploration and comparison with OpenStreetMap.
 
 ### 📚 Developer libraries
 
 Reusable building blocks for configuration management and user interfaces.
 
-- **JGit Config** — A lightweight Java library for versioning and restoring filesystem-based application configuration.
-- **JGit Config Wicket** — Reusable Apache Wicket components for managing configuration history with JGit Config.
+- **[JGit Config](https://github.com/geoverse-dev/jgit-config)** — A lightweight Java library for versioning and restoring filesystem-based application configuration.
+- **[JGit Config Wicket](https://github.com/geoverse-dev/jgit-config-wicket)** — Reusable Apache Wicket components for managing configuration history with JGit Config.
 
 ### 🔬 Research & experimentation
 
