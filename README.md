@@ -44,6 +44,7 @@ Reusable building blocks for configuration management and user interfaces.
 Exploring new approaches, evaluating technologies, and sharing practical findings.
 
 - **GeoParquet Reader Benchmarks** — Comparing approaches and performance when reading GeoParquet datasets.
+- **[OpenPlanetData GeoParquet Optimization](https://github.com/geoverse-dev/openplanetdata-geoparquet-optimization)** — Research, evidence, and reproducibility records for optimizing and remotely reading the planet-scale OpenPlanetData OSM GeoParquet.
 - **State of the Map 2026 Samples** — Examples and experimental resources shared with the geospatial community.
 
 Discover the projects, their documentation, and source code at **[geoverse.dev](https://geoverse.dev/)**.

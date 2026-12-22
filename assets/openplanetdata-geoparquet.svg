@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">OpenPlanetData GeoParquet optimization</title>
+  <desc id="desc">A blue planet crossed by spatial row groups and remote range reads.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf5ff"/>
+      <stop offset="1" stop-color="#cfe7ff"/>
+    </linearGradient>
+    <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1687e6"/>
+      <stop offset="1" stop-color="#0758b8"/>
+    </linearGradient>
+    <clipPath id="globe"><circle cx="360" cy="180" r="123"/></clipPath>
+  </defs>
+  <rect width="720" height="360" fill="url(#background)"/>
+  <circle cx="360" cy="180" r="132" fill="#fff" opacity=".72"/>
+  <circle cx="360" cy="180" r="123" fill="url(#planet)"/>
+  <g clip-path="url(#globe)" fill="none" stroke="#aee3ff" stroke-width="3" opacity=".72">
+    <ellipse cx="360" cy="180" rx="92" ry="123"/>
+    <ellipse cx="360" cy="180" rx="46" ry="123"/>
+    <path d="M237 180h246M254 119h212M254 241h212"/>
+  </g>
+  <g clip-path="url(#globe)" fill="#72d5a4" opacity=".92">
+    <path d="M275 94l37-18 33 12 8 26-30 13-12 28-30-6-15-26z"/>
+    <path d="M332 157l33-17 35 13 18 35-19 22-5 53-30 31-17-43-24-23 11-31-15-21z"/>
+    <path d="M421 91l40 21 24 40-18 19-35-11-19-26z"/>
+  </g>
+  <g fill="#fff" stroke="#0b67c7" stroke-width="3">
+    <rect x="76" y="80" width="142" height="42" rx="10"/>
+    <rect x="76" y="139" width="112" height="42" rx="10"/>
+    <rect x="76" y="198" width="156" height="42" rx="10"/>
+    <rect x="502" y="105" width="142" height="42" rx="10"/>
+    <rect x="532" y="164" width="112" height="42" rx="10"/>
+    <rect x="488" y="223" width="156" height="42" rx="10"/>
+  </g>
+  <g fill="none" stroke="#1687e6" stroke-linecap="round" stroke-width="4">
+    <path d="M218 101h43M188 160h56M232 219h35M459 126h43M476 185h56M453 244h35"/>
+  </g>
+  <g fill="#0b67c7">
+    <circle cx="263" cy="101" r="6"/><circle cx="246" cy="160" r="6"/><circle cx="269" cy="219" r="6"/>
+    <circle cx="457" cy="126" r="6"/><circle cx="474" cy="185" r="6"/><circle cx="451" cy="244" r="6"/>
+  </g>
+</svg>
