@@ -29,6 +29,7 @@ Tools and libraries for working with open geospatial data formats, catalogs, and
 Connecting open geospatial technologies and making spatial data more accessible.
 
 - **GeoServer + Portolan** — Integration of Portolan catalogs with GeoServer.
+- **[Portolan GeoServer](https://github.com/geoverse-dev/portolan-geoserver)** — Python CLI for planning, publishing, and synchronizing Portolan catalogs with GeoServer.
 - **[GeoServer GitConfig](https://geoverse.dev/geoserver-gitconfig.html)** — Versioning, review, and restoration of GeoServer catalog configuration for vanilla and Cloud deployments, with a complete usage demonstration.
 - **JOSM GeoParquet** — Bringing GeoParquet datasets into JOSM for exploration and comparison with OpenStreetMap.
 
